@@ -1,0 +1,115 @@
+.reservations-page {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 55px 0 70px;
+}
+
+.reservations-heading {
+  margin-bottom: 35px;
+}
+
+.reservations-heading h1 {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.reservations-heading p {
+  color: #69747a;
+  font-size: 16px;
+}
+
+.reservations-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.reservation-card {
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  padding: 28px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.reservation-card h3 {
+  color: #367A9E;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+.reservation-card p {
+  color: #69747a;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.reservation-status {
+  display: inline-block;
+  background-color: #D6E4EA;
+  color: #367A9E;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.delete-button {
+  display: block;
+  margin-top: 20px;
+  background-color: #fff;
+  color: #c0392b;
+  border: 1px solid #c0392b;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.delete-button:hover {
+  background-color: #c0392b;
+  color: white;
+}
+
+.empty-reservations {
+  grid-column: 1 / -1;
+  background-color: white;
+  border-radius: 18px;
+  padding: 55px 25px;
+  text-align: center;
+}
+
+.empty-reservations h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.empty-reservations p {
+  color: #69747a;
+  margin-bottom: 25px;
+}
+
+.empty-reservations .primary-button {
+  display: inline-block;
+}
+
+@media (max-width: 750px) {
+  .reservations-page {
+    padding: 35px 0;
+  }
+
+  .reservations-heading h1 {
+    font-size: 28px;
+  }
+
+  .reservations-list {
+    grid-template-columns: 1fr;
+  }
+}
